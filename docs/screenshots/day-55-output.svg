@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="980" height="576" viewBox="0 0 980 576"><rect width="980" height="576" rx="10" fill="#0b1020"/><circle cx="22" cy="20" r="6" fill="#ff5f57"/><circle cx="44" cy="20" r="6" fill="#febc2e"/><circle cx="66" cy="20" r="6" fill="#28c840"/><text x="88" y="25" fill="#8b9bb4" font-family="monospace" font-size="13">Day 55 - Ai.Automation.Engineering.Days.51.To.55 - actual test output</text><text x="18" y="58" fill="#d6deeb" font-family="monospace" font-size="13">test_aggregate_is_mean_over_answerable_only (test_rag_eval.TestEvaluateAndAbstention.test_aggregate_is_mean_ov</text>
+<text x="18" y="77" fill="#d6deeb" font-family="monospace" font-size="13">  er_answerable_only) ... ok</text>
+<text x="18" y="96" fill="#d6deeb" font-family="monospace" font-size="13">test_correct_abstention_scored_separately (test_rag_eval.TestEvaluateAndAbstention.test_correct_abstention_sco</text>
+<text x="18" y="115" fill="#d6deeb" font-family="monospace" font-size="13">  red_separately) ... ok</text>
+<text x="18" y="134" fill="#d6deeb" font-family="monospace" font-size="13">test_evaluate_query_reports_counts_and_first_rank (test_rag_eval.TestEvaluateAndAbstention.test_evaluate_query</text>
+<text x="18" y="153" fill="#d6deeb" font-family="monospace" font-size="13">  _reports_counts_and_first_rank) ... ok</text>
+<text x="18" y="172" fill="#d6deeb" font-family="monospace" font-size="13">test_false_abstention_lowers_coverage (test_rag_eval.TestEvaluateAndAbstention.test_false_abstention_lowers_co</text>
+<text x="18" y="191" fill="#d6deeb" font-family="monospace" font-size="13">  verage) ... ok</text>
+<text x="18" y="210" fill="#d6deeb" font-family="monospace" font-size="13">test_format_report_mentions_aggregate_and_abstention (test_rag_eval.TestEvaluateAndAbstention.test_format_repo</text>
+<text x="18" y="229" fill="#d6deeb" font-family="monospace" font-size="13">  rt_mentions_aggregate_and_abstention) ... ok</text>
+<text x="18" y="248" fill="#d6deeb" font-family="monospace" font-size="13">test_missed_abstention_when_system_answers_anyway (test_rag_eval.TestEvaluateAndAbstention.test_missed_abstent</text>
+<text x="18" y="267" fill="#d6deeb" font-family="monospace" font-size="13">  ion_when_system_answers_anyway) ... ok</text>
+<text x="18" y="286" fill="#d6deeb" font-family="monospace" font-size="13">test_context_precision_graded_weights (test_rag_eval.TestRankMetrics.test_context_precision_graded_weights) ..</text>
+<text x="18" y="305" fill="#d6deeb" font-family="monospace" font-size="13">  . ok</text>
+<text x="18" y="324" fill="#d6deeb" font-family="monospace" font-size="13">test_context_precision_rewards_relevant_first (test_rag_eval.TestRankMetrics.test_context_precision_rewards_re</text>
+<text x="18" y="343" fill="#d6deeb" font-family="monospace" font-size="13">  levant_first) ... ok</text>
+<text x="18" y="362" fill="#d6deeb" font-family="monospace" font-size="13">test_context_precision_zero_without_relevant_in_top_k (test_rag_eval.TestRankMetrics.test_context_precision_ze</text>
+<text x="18" y="381" fill="#d6deeb" font-family="monospace" font-size="13">  ro_without_relevant_in_top_k) ... ok</text>
+<text x="18" y="400" fill="#d6deeb" font-family="monospace" font-size="13">test_dcg_uses_exponential_gain_and_log_discount (test_rag_eval.TestRankMetrics.test_dcg_uses_exponential_gain_</text>
+<text x="18" y="419" fill="#d6deeb" font-family="monospace" font-size="13">  and_log_discount) ... ok</text>
+<text x="18" y="438" fill="#d6deeb" font-family="monospace" font-size="13">test_ndcg_penalises_buried_best_chunk (test_rag_eval.TestRankMetrics.test_ndcg_penalises_buried_best_chunk) ..</text>
+<text x="18" y="457" fill="#d6deeb" font-family="monospace" font-size="13">  . ok</text>
+<text x="18" y="476" fill="#d6deeb" font-family="monospace" font-size="13">test_ndcg_perfect_ranking_is_one (test_rag_eval.TestRankMetrics.test_ndcg_perfect_ranking_is_one) ... ok</text>
+<text x="18" y="495" fill="#d6deeb" font-family="monospace" font-size="13">test_ndcg_zero_when_no_positive_grades (test_rag_eval.TestRankMetrics.test_ndcg_zero_when_no_positive_grades) </text>
+<text x="18" y="514" fill="#d6deeb" font-family="monospace" font-size="13">  ... ok</text>
+<text x="18" y="533" fill="#d6deeb" font-family="monospace" font-size="13">test_reciprocal_rank_first_relevant_position (test_rag_eval.TestRankMetrics.test_reciprocal_rank_first_relevan</text>
+<text x="18" y="552" fill="#d6deeb" font-family="monospace" font-size="13">  t_position) ... ok</text>
+<text x="18" y="571" fill="#d6deeb" font-family="monospace" font-size="13">test_reciprocal_rank_zero_when_none_in_top_k (test_rag_eval.TestRankMetrics.test_reciprocal_rank_zero_when_non</text></svg>

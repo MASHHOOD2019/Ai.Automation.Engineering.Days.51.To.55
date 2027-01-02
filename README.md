@@ -78,6 +78,24 @@ python3 grounding.py
 
 ![Day 53 actual test output](docs/screenshots/day-53-output.svg)
 
+## Day 55: RAG Retrieval Evaluator (Python)
+
+[`day-55-rag-retrieval-evaluator/`](day-55-rag-retrieval-evaluator/) - A dependency free evaluator for the retrieval stage of a RAG system that scores a labelled golden set with precision@k, recall@k, hit rate@k, MRR, graded nDCG@k and graded context precision, reports per query and aggregate results, handles abstention on unanswerable queries, and fails a regression gate when a metric drops below a threshold or too far from a saved baseline.
+
+Research basis: Retrieval metrics compare the chunks a retriever returns with the chunks known to contain the answer, where hit rate@k, recall@k, precision@k, MRR and nDCG@k each answer a different question about whether the right passages reached the model and how near the top they ranked, as summarised at https://truvec.dev/blog/rag-evaluation-metrics-that-matter/ . Context precision is rank aware in the Ragas family of metrics, averaging precision@k over the positions of relevant chunks so a relevant chunk at rank 1 counts for more than the same chunk at rank 5, while context recall checks whether everything needed was retrieved, as described at https://dev.to/m_t_ramkrushna/ragas-how-to-actually-measure-your-rag-pipeline-faithfulness-context-precisionrecall-relevancy-26 . This programme implements those ideas directly on graded relevance judgements, so it needs no LLM judge, no embeddings and no network call, and can run in CI on every chunking, embedding or reranker change.
+
+Design: A QueryCase holds the ranked retrieved chunk ids, a graded relevance map, and answerable and abstained flags, with validation for empty ids, duplicate retrieved chunks and negative grades. Binary metrics count a chunk as relevant at or above a configurable threshold, precision keeps k as its denominator even for short result lists, nDCG uses gain 2 to the power of grade minus 1 with a log2 rank discount normalised by the ideal ordering, and context precision weights precision at each rank by that rank grade so it reduces to the binary Ragas form when grades are 0 or 1. Unanswerable queries are excluded from retrieval averages, where recall and nDCG are undefined, and are scored separately as correct, false or missed abstentions with abstention accuracy, false abstention rate and coverage. The regression gate checks minimum thresholds and an optional baseline with a maximum allowed drop, rejects unknown metric names so a typo cannot disable it, and returns a named failure reason per metric.
+
+Tests: 30/30 passing with python3 -m unittest -v, covering precision, recall, hit rate and threshold behaviour, reciprocal rank, DCG gain and discount arithmetic, perfect and buried nDCG rankings, graded and binary context precision, aggregate means over answerable queries only, correct, missed and false abstention handling, report formatting, gate pass, threshold failure, baseline drop and abstention gating, plus validation of k, grades, duplicates, empty golden sets and unknown gate metrics.
+
+```bash
+cd day-55-rag-retrieval-evaluator
+python3 -m unittest -v
+python3 rag_eval.py
+```
+
+![Day 55 actual test output](docs/screenshots/day-55-output.svg)
+
 ## Contributors
 
 - **Mashhood Ali** ([@MASHHOOD2019](https://github.com/MASHHOOD2019)) - author and maintainer.
